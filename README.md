@@ -1,27 +1,45 @@
 # Heated Lid-Driven Cavity Flow
 
-This repository contains a Python finite difference solver for a two-dimensional heated lid-driven cavity flow.
+This repository contains the numerical models developed for the study project:
 
-## Current features
+**Numerical Investigation of Forced Convection in a Heated Lid-Driven Cavity Flow Using Python and OpenFOAM**
 
-- 2D incompressible Navier-Stokes equations
-- Pressure Poisson equation
-- Heat transfer equation
-- Forward Euler time stepping
-- Finite difference discretization
-- Convergence residuals
+## Main features
 
-## Current limitations
+- 2D incompressible lid-driven cavity flow
+- Staggered MAC grid
+- Projection pressure-velocity coupling
+- DCT-based pressure Poisson solution
+- Validation against Ghia et al. benchmark data
+- Comparison with OpenFOAM
+- Passive temperature transport
+- Prandtl-number study
+- Temperature-dependent thermal conductivity k(T)
+- Temperature-dependent specific heat capacity cp(T)
+- Temperature-dependent viscosity mu(T)
+- Local and average Nusselt-number analysis
 
-- First-order convection scheme
-- Simple Jacobi pressure solver
-- Constant material properties
-- No Boussinesq buoyancy term yet
-- No conjugate heat transfer yet
+## Main study conditions
 
-## Next steps
+- Reynolds number: Re = 400
+- Final grid: 129 x 129
+- Lid velocity: 1.0 m/s
+- Cavity length: 0.1 m
+- Bottom-wall temperature: 350 K
+- Top-wall temperature: 300 K
 
-- Add Boussinesq approximation
-- Add grid convergence study
-- Compare with OpenFOAM
-- Improve documentation
+## Variable-property working fluid
+
+50 vol.% ethylene glycol / water mixture over 300–350 K.
+
+## Software
+
+- Python
+- NumPy
+- SciPy
+- Matplotlib
+- OpenFOAM v2412
+
+## Author
+
+Senesh Shehan Wijerathna
